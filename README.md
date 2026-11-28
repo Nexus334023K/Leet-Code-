@@ -9,9 +9,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0485-max-consecutive-ones](https://github.com/Nexus334023K/Leet-Code-/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/Nexus334023K/Leet-Code-/tree/master/0645-set-mismatch) |
 | [1929-concatenation-of-array](https://github.com/Nexus334023K/Leet-Code-/tree/master/1929-concatenation-of-array) |
 ## Simulation
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Nexus334023K/Leet-Code-/tree/master/1929-concatenation-of-array) |
+## Hash Table
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/Nexus334023K/Leet-Code-/tree/master/0645-set-mismatch) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/Nexus334023K/Leet-Code-/tree/master/0645-set-mismatch) |
+## Sorting
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/Nexus334023K/Leet-Code-/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
