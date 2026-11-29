@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Nexus334023K/Leet-Code-/tree/master/0001-two-sum) |
 | [0485-max-consecutive-ones](https://github.com/Nexus334023K/Leet-Code-/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/Nexus334023K/Leet-Code-/tree/master/0645-set-mismatch) |
 | [1929-concatenation-of-array](https://github.com/Nexus334023K/Leet-Code-/tree/master/1929-concatenation-of-array) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Nexus334023K/Leet-Code-/tree/master/0001-two-sum) |
 | [0645-set-mismatch](https://github.com/Nexus334023K/Leet-Code-/tree/master/0645-set-mismatch) |
 ## Bit Manipulation
 |  |
